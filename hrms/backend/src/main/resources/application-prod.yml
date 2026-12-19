@@ -1,0 +1,9 @@
+spring:
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/hrms}
+    username: ${DB_USERNAME:hrms}
+    password: ${DB_PASSWORD:hrms}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
